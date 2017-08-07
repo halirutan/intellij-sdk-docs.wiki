@@ -2,6 +2,7 @@
 - [FAQ](FAQ)
 - References and Resolve
   - [Caching References](References-Caching-References)
+  - [Resolve to fake PSIElements](References-Fake-Resolve)
 - Indexing
 - Errors and Profiling
   - [Profiling a plugin](Profiling-with-YouTrack)
