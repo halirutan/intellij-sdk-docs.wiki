@@ -18,11 +18,11 @@ Yes. The IntelliJ framework ships with a third-party librarly `com.github.markus
 
 ## What are the possibilities to provide syntax coloring?
 
-The IDE has several syntax colouring options: lexer, annotator, external annotator. Lexer is the fastest but also the most limited. It will syntax color the file immediately based on lexer-tokesn. This is not as flexible as the annotator method, that works on the syntax tree (the PSI) but it needs to be fast because it occurs every time a file is modified. The annotator highlighting occurs after a short delay in typing.
+The IDE has several syntax colouring options: lexer, annotator, external annotator. Lexer is the fastest but also the most limited. It will syntax color the file immediately based on lexer-tokens. This is not as flexible as the annotator method, that works on the syntax tree (the PSI) but it needs to be fast because it occurs every time a file is modified. The annotator highlighting occurs after a short delay in typing.
 
 The implementation is identical for all options, the only difference is how it is registered and when the IDE invokes it. For sizeable files, the lexer creates too much of a delay in typing response but does give the fastest syntax highlighting feedback.
 
-The most common pattern is to implement a simple lexer-token based coloring and add more complex highlighting, that need to inspect the PSI tree as annotators.
+The most common pattern is to implement a simple lexer-token based coloring and add more complex highlighting through annotators, that can inspect the PSI tree and make powerful deductions about the code.
 
 # Working with PSI
 
