@@ -23,3 +23,30 @@ The IDE has several syntax colouring options: lexer, annotator, external annotat
 The implementation is identical for all options, the only difference is how it is registered and when the IDE invokes it. For sizeable files, the lexer creates too much of a delay in typing response but does give the fastest syntax highlighting feedback.
 
 The most common pattern is to implement a simple lexer-token based coloring and add more complex highlighting, that need to inspect the PSI tree as annotators.
+
+# Working with PSI
+
+## Where would I use a `LightElement`?
+
+## What is a `SyntheticElement`?
+
+## What is an `ElementManipulator` for?
+
+For one, it is a unified way to handle `PsiElement` renaming. Instead of renaming an element, you request a manipulator for a `PsiElement` and then you feed it with the new text. One example is `com.intellij.lang.properties.references.PropertyReferenceBase#handleElementRename`
+
+It also helps the injection-editor to change contents of injection host properly. So, it's a unified way to change contents of PsiElements and it's required for injection hosts.
+
+# Working with the UI
+
+## Is it possible to create a temporary tool-window?
+
+Yes. Please see [Tool Windows](http://www.jetbrains.org/intellij/sdk/docs/user_interface_components/tool_windows.html):
+
+> The second method (temp tool window) involves simply calling `ToolWindowManager.registerToolWindow()` from your plugin code.
+
+
+# Managing a plugin
+
+## What version string should I for a pre-release?
+
+Beside the usual versions like `172.123` you can add several strings and still get correct ordering of your versions. The implementation details about how versions are compared can be found in [com.intellij.util.text.VersionComparatorUtil](https://github.com/JetBrains/intellij-community/blob/master/platform/util/src/com/intellij/util/text/VersionComparatorUtil.java).
