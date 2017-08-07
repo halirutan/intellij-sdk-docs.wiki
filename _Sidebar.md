@@ -6,6 +6,7 @@
   - [Caching References](References-Caching-References)
   - [Resolve to fake PSIElements](References-Fake-Resolve)
 - Indexing
+- Testing plugin code
 - Errors and Profiling
   - [Profiling a plugin](Profiling-with-YouTrack)
   - [Reporting bugs to GitHub](Error-Reporting-GitHub)
