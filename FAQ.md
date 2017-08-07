@@ -1,0 +1,3 @@
+# General
+
+- **Where do I find a list of extension points (EP)?:** The file is located in the idea sources under [platform-resources/META-INF/LangExtensionPoints.xml](https://github.com/JetBrains/intellij-community/blob/master/platform/platform-resources/src/META-INF/LangExtensions.xml). If you already develop a plugin and have set up your IntelliJ SDK correctly, you can open your `plugin.xml`, navigate over any of the EP's you have already implemented and press `Ctrl+B` to jump directly to the file.
