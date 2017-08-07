@@ -3,3 +3,4 @@
 - References and Resolve
   - [Caching References](References-Caching-References)
 - Indexing
+- Errors and Profiling
