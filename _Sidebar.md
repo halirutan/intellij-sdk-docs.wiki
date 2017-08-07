@@ -4,3 +4,5 @@
   - [Caching References](References-Caching-References)
 - Indexing
 - Errors and Profiling
+  - [Profiling a plugin](Profiling-with-YouTrack)
+  - [Reporting bugs to GitHub](Error-Reporting-GitHub)
