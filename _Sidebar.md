@@ -1,5 +1,7 @@
 - [Home](Home)
 - [FAQ](FAQ)
+- Working with PSI
+  -[Visitors](PSI-Visitors)
 - References and Resolve
   - [Caching References](References-Caching-References)
   - [Resolve to fake PSIElements](References-Fake-Resolve)
