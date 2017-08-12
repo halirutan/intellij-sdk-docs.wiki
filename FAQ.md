@@ -44,6 +44,16 @@ Yes. Please see [Tool Windows](http://www.jetbrains.org/intellij/sdk/docs/user_i
 
 > The second method (temp tool window) involves simply calling `ToolWindowManager.registerToolWindow()` from your plugin code.
 
+## How can I create a diff view/editor (server content on left side (read only), local file content on right side)?
+
+The classes in the package `com.intellij.diff` are your friends. A minimal example could look like
+
+```java
+DocumentContent content1 = DiffContentFactory.getInstance().create("Some read-only server content");
+DocumentContent content2 = DiffContentFactory.getInstance().createDocument(project, vFile);
+DiffManager.getInstance().showDiff(project, new SimpleDiffRequest("My Diff", content1, content2, "Server version", "Local version"));
+```
+
 
 # Managing a plugin
 
