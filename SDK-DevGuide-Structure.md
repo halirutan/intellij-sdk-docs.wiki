@@ -56,8 +56,27 @@
 - Getting Started
 - Extension Points
 - Project Structure
-- Custom Language Support
+- Custom Languages
   - Custom Language Support
+    - Registering File Type
+    - Implementing Lexer
+    - Implementing Parser and PSI
+    - Syntax Highlighting and Error Highlighting
+    - References and Resolve
+    - Code Completion
+    - Find Usages
+    - Rename Refactoring
+    - Safe Delete Refactoring
+    - Code Formatter
+    - Code Inspections and Intentions
+    - Structure View
+    - Surround With
+    - Go to Class and Go to Symbol
+    - Documentation
+    - Additional Minor Features
+    - To do support
+    - Parameter Info
+    - Parameter Hints
   - Injected Languages
   - Compiler
   - Debugger
