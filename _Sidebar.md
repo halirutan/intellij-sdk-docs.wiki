@@ -10,3 +10,5 @@
 - Errors and Profiling
   - [Profiling a plugin](Profiling-with-YouTrack)
   - [Reporting bugs to GitHub](Error-Reporting-GitHub)
+- Misc
+  - [SDK DevGuide Structure](SDK-DevGuide-Structure)
