@@ -1,22 +1,22 @@
 # General
 
-## Is there a chat-room for plugin developers?
+### Is there a chat-room for plugin developers?
 
 Yes, there is a [Gitter chat room](https://gitter.im/IntelliJ-Plugin-Developers/Lobby)
 
-## Where do I find a list of extension points (EP)?
+### Where do I find a list of extension points (EP)?
 
 The file is located in the idea sources under [platform-resources/META-INF/LangExtensionPoints.xml](https://github.com/JetBrains/intellij-community/blob/master/platform/platform-resources/src/META-INF/LangExtensions.xml). If you already develop a plugin and have set up your IntelliJ SDK correctly, you can open your `plugin.xml`, navigate over any of the EP's you have already implemented and press `Ctrl+B` to jump directly to the file.
 
-## Is there a way to parse a command-line?
+### Is there a way to parse a command-line?
 
 Yes. Navigate to `com.intellij.execution.configurations.GeneralCommandLine` and inspect the package. Inside the `ParameterList` class there is a method `addParametersString` that does the job. Therefore, create a `ParamterList` object, call this method and access the parsed parameters through the API.
 
-## Can I work with `plist` files found on Mac OS?
+### Can I work with `plist` files found on Mac OS?
 
 Yes. The IntelliJ framework ships with a third-party librarly `com.github.markusbernhardt.proxy.util.PListParser` that does the job.
 
-## What are the possibilities to provide syntax coloring?
+### What are the possibilities to provide syntax coloring?
 
 The IDE has several syntax colouring options: lexer, annotator, external annotator. Lexer is the fastest but also the most limited. It will syntax color the file immediately based on lexer-tokens. This is not as flexible as the annotator method, that works on the syntax tree (the PSI) but it needs to be fast because it occurs every time a file is modified. The annotator highlighting occurs after a short delay in typing.
 
@@ -26,11 +26,11 @@ The most common pattern is to implement a simple lexer-token based coloring and 
 
 # Working with PSI
 
-## Where would I use a `LightElement`?
+### Where would I use a `LightElement`?
 
-## What is a `SyntheticElement`?
+### What is a `SyntheticElement`?
 
-## What is an `ElementManipulator` for?
+### What is an `ElementManipulator` for?
 
 For one, it is a unified way to handle `PsiElement` renaming. Instead of renaming an element, you request a manipulator for a `PsiElement` and then you feed it with the new text. One example is `com.intellij.lang.properties.references.PropertyReferenceBase#handleElementRename`
 
@@ -38,19 +38,19 @@ It also helps the injection-editor to change contents of injection host properly
 
 # Debugging a plugin
 
-## Is there a way to disable `ProcessCanceledException` when debugging a plugin?
+### Is there a way to disable `ProcessCanceledException` when debugging a plugin?
 
 Yes. Use the JVM parameter `-Didea.ProcessCanceledException=disabled`
 
 # Working with the UI
 
-## Is it possible to create a temporary tool-window?
+### Is it possible to create a temporary tool-window?
 
 Yes. Please see [Tool Windows](http://www.jetbrains.org/intellij/sdk/docs/user_interface_components/tool_windows.html):
 
 > The second method (temp tool window) involves simply calling `ToolWindowManager.registerToolWindow()` from your plugin code.
 
-## How can I create a diff view/editor (server content on left side (read only), local file content on right side)?
+### How can I create a diff view/editor (server content on left side (read only), local file content on right side)?
 
 The classes in the package `com.intellij.diff` are your friends. A minimal example could look like
 
@@ -63,6 +63,6 @@ DiffManager.getInstance().showDiff(project, new SimpleDiffRequest("My Diff", con
 
 # Managing a plugin
 
-## What version string should I for a pre-release?
+### What version string should I for a pre-release?
 
 Beside the usual versions like `172.123` you can add several strings and still get correct ordering of your versions. The implementation details about how versions are compared can be found in [com.intellij.util.text.VersionComparatorUtil](https://github.com/JetBrains/intellij-community/blob/master/platform/util/src/com/intellij/util/text/VersionComparatorUtil.java).
