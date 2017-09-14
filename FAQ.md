@@ -36,6 +36,12 @@ For one, it is a unified way to handle `PsiElement` renaming. Instead of renamin
 
 It also helps the injection-editor to change contents of injection host properly. So, it's a unified way to change contents of PsiElements and it's required for injection hosts.
 
+# Debugging a plugin
+
+## Is there a way to disable `ProcessCanceledException` when debugging a plugin?
+
+Yes. Use the JVM parameter `-Didea.ProcessCanceledException=disabled`
+
 # Working with the UI
 
 ## Is it possible to create a temporary tool-window?
