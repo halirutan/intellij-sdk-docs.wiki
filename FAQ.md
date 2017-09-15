@@ -24,6 +24,19 @@ The implementation is identical for all options, the only difference is how it i
 
 The most common pattern is to implement a simple lexer-token based coloring and add more complex highlighting through annotators, that can inspect the PSI tree and make powerful deductions about the code.
 
+### Are there any tips when I want to support libraries in my custom language?
+
+Here are three hints I find useful [given by Alexander Zolotov]:
+
+1. using LibraryImpl for non-java languages is usually not good solution.
+    - external java-models like Gradle or Maven will rewrite your libraries
+    - user can edit it via Project Structure and will break your language support
+    - libraries of your language will be added in Java-classpath on running Java-applications and tests
+    - you will get a serialized libraries in .idea/ which is not that you usually want to add to VCS
+2. if you use LibraryImpl, you should add all stuff to SOURCES to make e.g. Find usages works, and to CLASSES to show all the stuff in Project View under External libraries node
+3. Since 2017.1 (or 2017.2?) we have AdditionalLibraryRootsProvider which allows you to provide addition roots for code insight and adding under External libraries node in runtime. Persistence of these roots is on you.
+
+
 # Working with PSI
 
 ### Where would I use a `LightElement`?
