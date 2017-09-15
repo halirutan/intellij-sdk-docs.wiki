@@ -38,6 +38,19 @@ It also helps the injection-editor to change contents of injection host properly
 
 # Debugging a plugin
 
+### Is there a way to debug my plugin on AndroidStudio or other IntelliJ IDE's?
+
+If you are using gradle, this is simple. Install e.g. AndroidStudio and use `intellij.alternativeIdePath` to point to its installation. A typical `intellij` section in `build.gradle` could then look like this
+
+```
+intellij {
+    version = '2017.2.3'
+    updateSinceUntilBuild = true
+    pluginName = 'Key-Promoter-X'
+    intellij.alternativeIdePath = '/Applications/Development/Android Studio.app'
+}
+```
+
 ### Is there a way to disable `ProcessCanceledException` when debugging a plugin?
 
 Yes. Use the JVM parameter `-Didea.ProcessCanceledException=disabled`
