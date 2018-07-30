@@ -70,6 +70,10 @@ Yes. Use the JVM parameter `-Didea.ProcessCanceledException=disabled`
 
 # Working with the UI
 
+## Where can I find information about good UI design
+
+Please look at the [IntelliJ Platform UI Guidelines](https://jetbrains.github.io/ui/)
+
 ### Is it possible to create a temporary tool-window?
 
 Yes. Please see [Tool Windows](http://www.jetbrains.org/intellij/sdk/docs/user_interface_components/tool_windows.html):
