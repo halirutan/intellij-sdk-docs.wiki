@@ -36,6 +36,13 @@ Here are three hints I find useful [given by Alexander Zolotov]:
 2. if you use LibraryImpl, you should add all stuff to SOURCES to make e.g. Find usages works, and to CLASSES to show all the stuff in Project View under External libraries node
 3. Since 2017.1 (or 2017.2?) we have AdditionalLibraryRootsProvider which allows you to provide addition roots for code insight and adding under External libraries node in runtime. Persistence of these roots is on you.
 
+### How can I restart IDEA from custom plugin?
+
+Use
+
+```java
+com.intellij.openapi.application.ex.ApplicationEx#restart
+```
 
 # Working with PSI
 
