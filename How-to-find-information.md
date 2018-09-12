@@ -12,3 +12,13 @@ Would this be controlled by ASTBlock?
 5. Open your `plugin.xml` and type `<word..` as if you want to create a new extension.
 6. The first hit in the autocompletion box is `wordBoundaryFilter`
 7. Navigate to `com.intellij.openapi.editor.actions.WordBoundaryFilter` and find that it might what you are seeking.
+
+## Check internet connectivity
+
+> Does someone know how to check if the machine is connected to the internet? My question was more like if there is an api/utility for that built-in in the IntelliJ SDK.
+
+1. Open your plugin project so that you have IntelliJ SDK sources available.
+2. Use `Ctrl+N` to search for a class. We are trying to find a first hint where we should start looking. Search for `com.intellij.*.Http` to restrict the search to the IntelliJ namespace.
+3. First hit is `com.intellij.util.net.HttpConfigurable`. Navigate there and in the project view, look what other classes are in the package.
+4. A quick look reveals `com.intellij.util.net.NetUtils` in the same package. Look through the sources if you find something that might be of use
+5. Find that you can use `com.intellij.util.net.NetUtils#canConnectToRemoteSocket` to test if a host is online (like `www.google.com` on port 80)
