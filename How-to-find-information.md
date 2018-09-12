@@ -9,6 +9,6 @@ Would this be controlled by ASTBlock?
 2. Go to "Tools | Internal Actions | UI Debugger"
 3. In the UI Debugger use the tab "Actions
 4. In your main editor, use Ctrl+Right/Left and see that the action called is `com.intellij.openapi.editor.actions.NextWordAction`. Now we have a clue that if an extension is available, it might contain the word "word"
-5. Open your `plugin.xml`, open a new extension bracked and type `word`
+5. Open your `plugin.xml` and type `<word..` as if you want to create a new extension.
 6. The first hit in the autocompletion box is `wordBoundaryFilter`
 7. Navigate to `com.intellij.openapi.editor.actions.WordBoundaryFilter` and find that it might what you are seeking.
