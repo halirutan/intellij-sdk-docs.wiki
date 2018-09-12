@@ -1,5 +1,3 @@
-# How on earth do I find information about certain features?
-
 One common problem with the IntelliJ SDK is to find information about how you can use/extend/mimic certain features or behaviors. Since knowing how to help yourself is more important than simply getting the information, here are some examples.
 
 ## Is there a way to control where cursor stops?
