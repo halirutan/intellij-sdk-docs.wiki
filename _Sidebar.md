@@ -1,5 +1,6 @@
 - [Home](Home)
 - [FAQ](FAQ)
+- [How to find information](How-to-find-information)
 - Working with PSI
   -[Visitors](PSI-Visitors)
 - References and Resolve
