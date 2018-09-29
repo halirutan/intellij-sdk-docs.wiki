@@ -4,9 +4,13 @@
 
 Yes, there is a [Gitter chat room](https://gitter.im/IntelliJ-Plugin-Developers/Lobby)
 
+### Is there a forum for plugin developers?
+
+Yes, there is an official _plugin developer's_ forum on [JetBrains community support](https://intellij-support.jetbrains.com/hc/en-us/community/topics/200366979-IntelliJ-IDEA-Open-API-and-Plugin-Development).  This is actively monitored by JetBrains' staff.
+
 ### Where is the plugin SDK documentation?
 
-Yes, the official SDK documentation is [on JetBrains web site](https://www.jetbrains.org/intellij/sdk/docs/welcome.html)
+Yes, the official SDK documentation is on [JetBrains web site](https://www.jetbrains.org/intellij/sdk/docs/welcome.html)
 
 ### Is there any other documentation you can recommend?
 
