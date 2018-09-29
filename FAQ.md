@@ -10,7 +10,7 @@ Yes, there is an official _plugin developer's_ forum on [JetBrains community sup
 
 ### Where is the plugin SDK documentation?
 
-Yes, the official SDK documentation is on [JetBrains web site](https://www.jetbrains.org/intellij/sdk/docs/welcome.html)
+The official SDK documentation is on [JetBrains web site](https://www.jetbrains.org/intellij/sdk/docs/welcome.html)
 
 ### Is there any other documentation you can recommend?
 
