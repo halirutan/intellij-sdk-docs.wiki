@@ -4,6 +4,14 @@
 
 Yes, there is a [Gitter chat room](https://gitter.im/IntelliJ-Plugin-Developers/Lobby)
 
+### Where is the plugin SDK documentation?
+
+Yes, the official SDK documentation is [on JetBrains web site](https://www.jetbrains.org/intellij/sdk/docs/welcome.html)
+
+### Is there any other documentation you can recommend?
+
+You might want to read [Antlr's plugin development notes](https://github.com/antlr/jetbrains/blob/master/doc/plugin-dev-notes.md)
+
 ### Where do I find a list of extension points (EP)?
 
 The file is located in the idea sources under [platform-resources/META-INF/LangExtensionPoints.xml](https://github.com/JetBrains/intellij-community/blob/master/platform/platform-resources/src/META-INF/LangExtensions.xml). If you already develop a plugin and have set up your IntelliJ SDK correctly, you can open your `plugin.xml`, navigate over any of the EP's you have already implemented and press `Ctrl+B` to jump directly to the file.
