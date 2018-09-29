@@ -73,7 +73,10 @@ intellij {
 
 ### Is there a way to disable `ProcessCanceledException` when debugging a plugin?
 
-Yes. Use the JVM parameter `-Didea.ProcessCanceledException=disabled`
+Yes. Use the JVM parameter `-Didea.ProcessCanceledException=disabled`.  Note that there are some instances where the ProcessCanceledException is still thrown (such as when attempting to write on a background thread), but it will no longer be thrown due to timeout.  You can now happily stop at a breakpoint for any length of time.  However, you cannot cancel operations in progress, so it is not recommended to leave this set for normal debugging.
+
+It is easiest to set this (along with `-Didea.is.internal=true`) in your run configurations.  It is convenient to make a copy of your run/debug configuration with and without the ProcessCanceledException so that you can switch between them effortlessly.  
+
 
 # Working with the UI
 
