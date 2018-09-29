@@ -16,6 +16,18 @@ The official SDK documentation is on [JetBrains web site](https://www.jetbrains.
 
 You might want to read [Antlr's plugin development notes](https://github.com/antlr/jetbrains/blob/master/doc/plugin-dev-notes.md)
 
+### What are the "Community Sources?"
+
+IntelliJ IDEA and all of JetBrains language editor sub-products (e.g. PyCharm, RubyMine, etc., including Google's Android Toolkit) are created using a base set of source code.  JetBrains makes this [available to the public as the open-source "Community Edition"](https://github.com/jetbrains/intellij-community) (a.k.a. CE).  This source code is invaluable for plugin developers because it is the definitive answer for "How is XXX done?"  It is particularly valuable because all of the source code for the Java language support is included.  That is: There is an example for how to create/use all of the functionality required in a language plugin.  It is recommended (almost required) that you obtain and inspect these sources as a first step to implementing any functionality.
+
+To retrieve the sources, clone the [Community Edition Source code](https://github.com/jetbrains/intellij-community) to your local computer.  (`git clone --recurse-submodules https://github.com/jetbrains/intellij-community`)
+
+It is not necessary (but it is advantageous) to build the community edition and run it.  To do so, [follow the instructions from the repository](https://github.com/JetBrains/intellij-community/blob/master/README.md).
+
+When pulling sources, be sure to get all of the tags (`git fetch --tags origin`).  Each product release has a tag that matches it, and using them is how you guarantee that the sources match the product you are running: `git checkout idea/<version>` where version is the build number from the "About" dialog in IDEA.  (Otherwise, the debugger will often point to the wrong source lines.)
+
+To use the CE sources along with the Ultimate Edition, simply add them to the Source Path of your SDK Settings (IDEA's menu: File->Project Structure...->SDKs->SourcePath).  Make sure you check out the right version!!  Note that if you use the CE sources with UE, debugging will be much harder; JetBrains reduces (mangles) the jar files so that variable names are changed and do not necessarily match those in the sources.  (This has been better recently, so your experience may vary.)
+
 ### Where do I find a list of extension points (EP)?
 
 The file is located in the idea sources under [platform-resources/META-INF/LangExtensionPoints.xml](https://github.com/JetBrains/intellij-community/blob/master/platform/platform-resources/src/META-INF/LangExtensions.xml). If you already develop a plugin and have set up your IntelliJ SDK correctly, you can open your `plugin.xml`, navigate over any of the EP's you have already implemented and press `Ctrl+B` to jump directly to the file.
