@@ -2,7 +2,7 @@ Every plugin developer will have to inspect the internals of IDEA at some point 
 
 ## Get IDEA's source code
 
-If you are using Gradle, you can use `downloadSources = true` inside the `intellij` block and you will get the sources of your IntelliJ SDK automatically. Otherwise, you can simply clone or download the [IntelliJ repository](https://github.com/JetBrains/intellij-community) and attach it to your SDK in the project settings. If you use the git repository, make sure that you check out the tag that matches your IDEA version.
+If you are using Gradle, you can use `downloadSources = true` inside the `intellij` block and you will get the sources of your IntelliJ SDK automatically. Otherwise, you can simply clone or download the [IntelliJ repository](https://github.com/JetBrains/intellij-community) and attach it to your SDK in the project settings. If you use the git repository, make sure that you check out the tag that matches your IDEA version. (Also see ["What are the Community Sources?" in the FAQ](https://github.com/halirutan/intellij-sdk-docs/wiki/FAQ#what-are-the-community-sources).)
 
 Now you have IDEA's code available during debugging and you can step into relevant portions. Additionally, you should always keep an eye on the call stack. It helps to understand when and why your methods are called and it always gives you a clue which classes are worth a look.
 
