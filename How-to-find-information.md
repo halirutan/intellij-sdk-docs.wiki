@@ -5,7 +5,7 @@ One common problem with the IntelliJ SDK is to find information about how you ca
 > I don't know what the proper terminology is here. I have a custom language and you can navigate by groups of text with Ctrl-Left and Ctrl-Right, and it automatically stops on the `.` character, which I want, but I'd also like it to stop on `$`. This also applies to the "expand selection" thing with Ctrl-W (by default).
 Would this be controlled by ASTBlock?
 
-1. Ensure you are running [IDEA in "internal mode"][Developer-tools]. That is, go to "Help | Edit Custom Properties" and paste `idea.is.internal=true`. Save it and restart IDEA
+1. Ensure you are running [IDEA in "internal mode"](Developer-tools). That is, go to "Help | Edit Custom Properties" and paste `idea.is.internal=true`. Save it and restart IDEA
 2. Go to "Tools | Internal Actions | UI Debugger"
 3. In the UI Debugger use the tab "Actions
 4. In your main editor, use Ctrl+Right/Left and see that the action called is `com.intellij.openapi.editor.actions.NextWordAction`. Now we have a clue that if an extension is available, it might contain the word "word"
