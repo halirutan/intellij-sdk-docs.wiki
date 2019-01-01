@@ -20,6 +20,8 @@ This will give you a whole bunch of tools in the "Tools | Internal Actions" menu
 
 After that, you can use, e.g., "Tools | Internal Actions | UI | UI Inspector" to see live which classes are used by IDEA's toolwindows, buttons, editors, dialogs, etc. In addition, internal mode lets you inspect PSI structures (without using the PSIViewer plugin) by using "Tools | View PSI Structure".
 
+An alternate approach to setting this flag is to add `-Didea.is.internal=true` to the "VM options" line in the Run Configuration ("Run | Edit Configurations...") for your plugin and gradle tasks.
+
 ## Attach the log-file of the sandbox to your run configuration
 
 Run your plugin and in the sandbox IDEA you go to "Help | Show Log in Filemanager". Copy the location and open the Run Configurations dialog. You will see a "Logs" tab on the right side if you have selected your plugin run config and there, you create a new "Log files to be shown in console" with the location of the sandbox log file.
