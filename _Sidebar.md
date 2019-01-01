@@ -1,4 +1,4 @@
 - [Home](Home)
-- [Plugin-Dev Tools](Tools)
+- [Developer Tools](Developer-tools)
 - [FAQ](FAQ)
 - [How to find information](How-to-find-information)
