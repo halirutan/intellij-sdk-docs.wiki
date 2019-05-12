@@ -2,3 +2,4 @@
 - [Developer Tools](Developer-tools)
 - [FAQ](FAQ)
 - [How to find information](How-to-find-information)
+- [Where are my log messages?](Log-mesages)
