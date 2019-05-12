@@ -1,4 +1,4 @@
-One of the questions that is asked many times is:
+One of the questions that are asked many times is:
 
 > I'm using `com.intellij.openapi.diagnostic.Logger`, but I can't see the messages anywhere.
 
